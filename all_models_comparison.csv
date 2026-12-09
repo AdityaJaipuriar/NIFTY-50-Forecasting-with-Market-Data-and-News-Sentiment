@@ -1,0 +1,21 @@
+Model,Features,Window,MAE,RMSE,Dir_Acc (%),ROC_AUC
+GRU,Price + Sentiment,Active News (Jan-Jun 2025),216.44,280.26,56.25,0.567
+GRU,Price Only,Active News (Jan-Jun 2025),192.84,267.15,50.0,0.4174
+LSTM,Price + Sentiment,Active News (Jan-Jun 2025),202.49,276.1,54.17,0.5496
+LSTM,Price Only,Active News (Jan-Jun 2025),198.2,266.47,50.0,0.52
+Random Forest,Price + Sentiment,Active News (Jan-Jun 2025),194.93,267.68,60.42,0.5461
+Random Forest,Price Only,Active News (Jan-Jun 2025),195.25,267.96,52.08,0.5235
+XGBoost,Price + Sentiment,Active News (Jan-Jun 2025),186.74,262.49,56.25,0.5896
+XGBoost,Price Only,Active News (Jan-Jun 2025),184.45,261.54,58.33,0.5913
+5-Day Moving Avg,Price Only,Full Test (2025+),231.86,307.85,46.61,
+ARIMA,Price Only,Full Test (2025+),153.2,204.7,52.75,
+Exponential Smoothing,Price Only,Full Test (2025+),153.41,204.61,47.46,
+GRU,Price + Sentiment,Full Test (2025+),165.52,216.13,49.57,0.5013
+GRU,Price Only,Full Test (2025+),158.31,209.04,50.85,0.5008
+LSTM,Price + Sentiment,Full Test (2025+),157.8,208.62,50.85,0.4693
+LSTM,Price Only,Full Test (2025+),158.09,210.21,51.49,0.5054
+Naive,Price Only,Full Test (2025+),153.18,204.16,,
+Random Forest,Price + Sentiment,Full Test (2025+),151.23,202.29,52.34,0.5434
+Random Forest,Price Only,Full Test (2025+),151.2,202.28,48.94,0.5304
+XGBoost,Price + Sentiment,Full Test (2025+),153.28,203.67,53.19,0.5358
+XGBoost,Price Only,Full Test (2025+),153.19,204.68,51.49,0.5305

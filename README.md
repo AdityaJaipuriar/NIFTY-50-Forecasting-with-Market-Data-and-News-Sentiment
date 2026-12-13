@@ -110,3 +110,14 @@ The SQL exports are shaped as date-indexed tables suitable for Power BI. Recomme
 - `model_metrics.csv` and `all_models_comparison.csv` contain differing summaries; document the exact run/window used for any final reported metric.
 - The reviewed project files did not include a `predict.py` entry point, saved trained model files, a model card, a documented 10-run experiment log, or a Power BI `.pbix`. Add these if they exist elsewhere or are required in the final submission.
 - The supplied data runs through November 2026 in the market files; 2026 annual-return and drawdown figures are partial-year values, not full-year results.
+
+
+
+## Contributors
+
+| Name | GitHub Profile |
+|------|----------------|
+| Hiten Upreti | [@hitenupreti](https://github.com/hitenupreti) |
+| Aditya Jaipuriar | [@AdityaJaipuriar](https://github.com/AdityaJaipuriar) |
+| Dhairya Vishwakarma | [@Dhairya-v72](https://github.com/Dhairya-v72) |
+| Ankur Gangwar | [@ankurgangwar4575-tech](https://github.com/ankurgangwar4575-tech) |
